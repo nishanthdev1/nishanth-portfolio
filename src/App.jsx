@@ -25,6 +25,14 @@ const TIMELINE = [
     icon: "🧠",
   },
   {
+    role: "Artificial Intelligence Intern",
+    company: "Zynku",
+    period: "Current",
+    desc: "Working as an Artificial Intelligence intern at Zynku, contributing to AI model development and applied machine learning projects.",
+    tags: ["AI", "Machine Learning", "Internship"],
+    icon: "🤖",
+  },
+  {
     role: "ML Intern",
     company: "Aadhyaa Skills & Research Centre",
     period: "Jun – Jul 2023",
